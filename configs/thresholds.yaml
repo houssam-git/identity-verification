@@ -1,0 +1,7 @@
+# Seuils appris sur LFW (phase 4, cellule 38)
+sface:
+  securite_far_0.1%: 0.343
+  equilibre_eer: 0.283
+arcface_center:
+  securite_far_0.1%: 0.253
+  equilibre_eer: 0.165

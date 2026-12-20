@@ -1,0 +1,14 @@
+streamlit
+streamlit-webrtc
+av
+opencv-contrib-python
+ultralytics
+torch
+torchvision
+scikit-image
+scikit-learn
+pandas
+pyyaml
+joblib
+matplotlib
+pillow
